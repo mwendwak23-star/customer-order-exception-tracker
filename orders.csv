@@ -1,0 +1,6 @@
+Order ID,Issue type,Owner,Status,Next update due,Last update,Last action,Update status,Escalation,Closure reason
+DEMO-01,Delayed delivery,Delivery coordinator,Waiting for carrier,2026-01-15 11:00,2026-01-15 09:00,Requested parcel trace,Overdue,Carrier supervisor now,
+DEMO-02,Damaged item,Returns specialist,In review,2026-01-15 13:00,2026-01-15 10:15,Requested replacement approval,Upcoming,Returns lead if approval stalls,
+DEMO-03,Stock issue,Inventory coordinator,Waiting for stock check,2026-01-15 12:00,2026-01-15 10:30,Asked warehouse to confirm availability,Due now,Inventory lead if unconfirmed,
+DEMO-04,Payment query,Billing specialist,In review,2026-01-15 14:00,2026-01-15 11:15,Requested payment reconciliation,Upcoming,Billing lead if unresolved by deadline,
+DEMO-05,Wrong address,Dispatch coordinator,Closed,,2026-01-15 11:45,Confirmed correction with customer,Closed,None,Address corrected before dispatch and customer informed
